@@ -1,0 +1,12 @@
+{
+  "title": "browser-harness daemon",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Persistent daemon managing Chrome sessions and coordinating OS approval and recording.",
+  "provides": ["browser-harness daemon"],
+  "uses": [
+    { "module": "macos", "port": "macOS Chrome approval adapter" },
+    { "module": "media", "port": "session media recorder" }
+  ],
+  "source": ["src/browser_harness/daemon.py"]
+}

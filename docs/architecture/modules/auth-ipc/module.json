@@ -1,0 +1,11 @@
+{
+  "title": "Local daemon IPC and auth helpers",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "IPC framing and local auth between CLI and daemon.",
+  "provides": ["local daemon IPC"],
+  "uses": [
+    { "module": "daemon", "port": "browser-harness daemon" }
+  ],
+  "source": ["src/browser_harness/_ipc.py", "src/browser_harness/auth.py"]
+}
