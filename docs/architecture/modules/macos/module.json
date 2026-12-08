@@ -1,0 +1,9 @@
+{
+  "title": "macOS Chrome approval adapter",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "macOS Chrome permission-sheet detection and PID-targeted accessibility handling.",
+  "provides": ["macOS Chrome approval adapter"],
+  "uses": [],
+  "source": ["src/browser_harness/macos.py"]
+}

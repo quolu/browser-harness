@@ -1,0 +1,9 @@
+{
+  "title": "Session media recorder and video renderer",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Captures browser session frames and renders video output.",
+  "provides": ["session media recorder"],
+  "uses": [],
+  "source": ["src/browser_harness/recorder.py", "src/browser_harness/video.py", "src/browser_harness/video_render.py", "src/browser_harness/video-template.html"]
+}
